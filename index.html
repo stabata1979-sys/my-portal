@@ -3,81 +3,58 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Portal Site</title>
+    <title>News Portal Mock</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
     <style>
-        body { background-color: #f0f2f5; font-family: 'Helvetica Neue', Arial, sans-serif; }
-        .navbar { shadow: 0 2px 4px rgba(0,0,0,.1); }
-        .card { 
-            border: none; 
-            border-radius: 15px; 
-            transition: transform 0.3s ease, box-shadow 0.3s ease; 
-        }
-        .card:hover { 
-            transform: translateY(-10px); 
-            box-shadow: 0 10px 20px rgba(0,0,0,.15); 
-        }
-        .card-img-top {
-            border-top-left-radius: 15px;
-            border-top-right-radius: 15px;
-            object-fit: cover;
-            height: 200px;
-        }
-        .btn-primary { border-radius: 20px; padding: 0.5rem 1.5rem; }
+        .nav-tabs { flex-nowrap: nowrap; overflow-x: auto; white-space: nowrap; border-bottom: 2px solid #ff0000; }
+        .nav-link { color: #333; font-weight: bold; border: none !important; }
+        .nav-link.active { color: #fff !important; background-color: #ff0000 !important; }
+        
+        .news-item { display: flex; padding: 12px 0; border-bottom: 1px solid #eee; text-decoration: none; color: #333; }
+        .news-item:hover { background-color: #f9f9f9; }
+        .news-img { width: 80px; height: 80px; object-fit: cover; border-radius: 4px; margin-right: 12px; }
+        .news-title { font-size: 1rem; font-weight: bold; line-height: 1.4; margin-bottom: 4px; }
+        .news-meta { font-size: 0.75rem; color: #888; }
+        .badge-new { background-color: #ff9900; color: #fff; font-size: 0.7rem; padding: 2px 4px; border-radius: 3px; }
     </style>
 </head>
 <body>
 
-<nav class="navbar navbar-expand-lg navbar-dark bg-dark mb-5">
-    <div class="container">
-        <a class="navbar-brand" href="#">My Portal</a>
-    </div>
-</nav>
+<div class="container py-3">
+    <h1 class="h4 border-bottom pb-2 mb-3 text-danger fw-bold">My News</h1>
 
-<div class="container">
-    <div class="row g-4">
-        <div class="col-12 col-md-6 col-lg-4">
-            <div class="card h-100 shadow-sm">
-                <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=600&q=80" class="card-img-top" alt="Tech">
-                <div class="card-body">
-                    <span class="badge bg-primary mb-2">Technology</span>
-                    <h5 class="card-title">Next.jsの世界へようこそ</h5>
-                    <p class="card-text">モダンなフロントエンド開発の主流、Next.jsの基本について学びましょう。</p>
-                    <a href="#" class="btn btn-outline-primary w-100">読む</a>
-                </div>
-            </div>
-        </div>
+    <ul class="nav nav-tabs mb-3 shadow-sm">
+        <li class="nav-item"><a class="nav-link active" href="#">主要</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">経済</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">エンタメ</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">スポーツ</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">国内</a></li>
+    </ul>
 
-        <div class="col-12 col-md-6 col-lg-4">
-            <div class="card h-100 shadow-sm">
-                <img src="https://images.unsplash.com/photo-1490730141103-6cac27aaab94?auto=format&fit=crop&w=600&q=80" class="card-img-top" alt="Design">
-                <div class="card-body">
-                    <span class="badge bg-success mb-2">Design</span>
-                    <h5 class="card-title">美しいUIの原則</h5>
-                    <p class="card-text">ユーザーが使いやすいと感じるデザインの共通点とは何かを探ります。</p>
-                    <a href="#" class="btn btn-outline-primary w-100">読む</a>
-                </div>
+    <div class="news-list">
+        <a href="#" class="news-item">
+            <img src="https://via.placeholder.com/80" class="news-img">
+            <div>
+                <div class="news-title">最新の技術ニュース：AIがポータルサイトを自動生成する時代へ</div>
+                <div class="news-meta">💬 120 · 1時間前 <span class="badge-new">NEW</span></div>
             </div>
-        </div>
-
-        <div class="col-12 col-md-6 col-lg-4">
-            <div class="card h-100 shadow-sm">
-                <img src="https://images.unsplash.com/photo-1515378791036-0648a3ef77b2?auto=format&fit=crop&w=600&q=80" class="card-img-top" alt="Dev">
-                <div class="card-body">
-                    <span class="badge bg-warning text-dark mb-2">Dev Tips</span>
-                    <h5 class="card-title">Vercelで爆速公開</h5>
-                    <p class="card-text">GitHubと連携して、数クリックで世界中にサイトを公開する方法。</p>
-                    <a href="#" class="btn btn-outline-primary w-100">読む</a>
-                </div>
+        </a>
+        <a href="#" class="news-item">
+            <img src="https://via.placeholder.com/80" class="news-img">
+            <div>
+                <div class="news-title">次世代のWebフレームワーク「Next.js」がもたらす高速体験</div>
+                <div class="news-meta">💬 85 · 3時間前</div>
             </div>
-        </div>
+        </a>
+        <a href="#" class="news-item">
+            <img src="https://via.placeholder.com/80" class="news-img">
+            <div>
+                <div class="news-title">VercelとGitHubの連携で、個人開発がもっと身近に</div>
+                <div class="news-meta">💬 42 · 6時間前</div>
+            </div>
+        </a>
     </div>
 </div>
 
-<footer class="text-center py-5 mt-5 text-muted">
-    <p>&copy; 2026 My Portal Site</p>
-</footer>
-
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
